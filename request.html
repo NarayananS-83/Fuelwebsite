@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Fuel - FuelAssist</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h2 class="logo">FuelAssist</h2>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-buttons">
+    <a href="login.html" class="btn login">Login</a>
+    <a href="signup.html" class="btn signup">Sign Up</a>
+  </div>
+</nav>
+
+<section class="form-section">
+  <h1>Request Fuel</h1>
+  <form action="success.html" method="GET">
+    <input type="text" placeholder="Name" required>
+    <input type="number" maxlength="10" placeholder="Phone" required>
+    <input type="text" placeholder="Location" required>
+
+    <select>
+      <option>Petrol</option>
+      <option>Diesel</option>
+    </select>
+
+    <input type="number" placeholder="Quantity (Litres)">
+    <button type="submit" class="btn submit">Submit</button>
+  </form>
+</section>
+
+</body>
+</html>
